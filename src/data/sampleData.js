@@ -1,0 +1,335 @@
+export const regions = [
+  {
+    id: 'lagos',
+    name: 'Lagos',
+    level: 'watch',
+    summary: 'Warmer than usual sea waters are bringing heavier rain. Expect wet roads and slow traffic in areas that flood easily.',
+    sst: '+1.2°C',
+    rainfall: '+35%',
+    temp: '31°C',
+    alerts: 2,
+  },
+  {
+    id: 'abuja',
+    name: 'Abuja',
+    level: 'normal',
+    summary: 'Conditions are close to normal. A good day to go out as planned, with a small chance of light rain in the evening.',
+    sst: '+0.4°C',
+    rainfall: '+12%',
+    temp: '29°C',
+    alerts: 0,
+  },
+  {
+    id: 'portharcourt',
+    name: 'Port Harcourt',
+    level: 'warning',
+    summary: 'Heavy rain and flood risk. Avoid low lying roads and check conditions before you travel.',
+    sst: '+1.8°C',
+    rainfall: '+60%',
+    temp: '28°C',
+    alerts: 2,
+  },
+  {
+    id: 'kano',
+    name: 'Kano',
+    level: 'watch',
+    summary: 'Very hot days. Drink plenty of water and avoid long hours in the midday sun.',
+    sst: '+0.6°C',
+    rainfall: '+18%',
+    temp: '36°C',
+    alerts: 1,
+  },
+  {
+    id: 'enugu',
+    name: 'Enugu',
+    level: 'normal',
+    summary: 'Cloudy with scattered showers. This is normal for the season, so plan as usual but carry an umbrella.',
+    sst: '+0.7°C',
+    rainfall: '+22%',
+    temp: '27°C',
+    alerts: 0,
+  },
+  {
+    id: 'maiduguri',
+    name: 'Maiduguri',
+    level: 'watch',
+    summary: 'Hot, dusty afternoons. Stay hydrated and limit time outdoors when the sun is strongest.',
+    sst: '+0.5°C',
+    rainfall: '+14%',
+    temp: '38°C',
+    alerts: 1,
+  },
+]
+
+export const communityPosts = [
+  {
+    id: 1,
+    name: 'Amara O.',
+    location: 'Lagos',
+    time: '25 min ago',
+    tag: 'Rainy',
+    text: 'Steady rain since early morning. Main roads are moving, but side streets near the market are starting to hold water. Leave a bit earlier if you are heading that way.',
+    helpful: 18,
+  },
+  {
+    id: 2,
+    name: 'Tunde A.',
+    location: 'Port Harcourt',
+    time: '1 hour ago',
+    tag: 'Flooded road',
+    text: 'The road near the junction is flooded and cars are turning back. Use the longer route today.',
+    helpful: 42,
+  },
+  {
+    id: 3,
+    name: 'Mercy K.',
+    location: 'Abuja',
+    time: '3 hours ago',
+    tag: 'Clear',
+    text: 'Bright and dry here, with a light breeze. Good morning to be out and the roads are all open.',
+    helpful: 9,
+  },
+]
+
+export const lessons = [
+  {
+    id: 1,
+    title: 'What is El Niño?',
+    category: 'Basics',
+    level: 'Beginner',
+    minutes: 4,
+  },
+  {
+    id: 2,
+    title: 'How El Niño changes rainfall',
+    category: 'Weather and Safety',
+    level: 'Beginner',
+    minutes: 5,
+  },
+  {
+    id: 3,
+    title: 'El Niño and your crops',
+    category: 'Farming and Food',
+    level: 'Intermediate',
+    minutes: 6,
+  },
+]
+
+export const regionFactor = {
+  lagos: 1,
+  abuja: 0.33,
+  portharcourt: 1.5,
+  kano: 0.5,
+  enugu: 0.6,
+  maiduguri: 0.4,
+}
+
+export const regionExtras = {
+  lagos: { humidity: '84%', wind: '18 km/h', air: 'Moderate' },
+  abuja: { humidity: '70%', wind: '12 km/h', air: 'Good' },
+  portharcourt: { humidity: '88%', wind: '22 km/h', air: 'Moderate' },
+  kano: { humidity: '45%', wind: '16 km/h', air: 'Moderate' },
+  enugu: { humidity: '78%', wind: '10 km/h', air: 'Good' },
+  maiduguri: { humidity: '35%', wind: '20 km/h', air: 'Poor' },
+}
+
+export const sstSeries = {
+  '7d': [
+    { label: 'Mon', value: 0.9 },
+    { label: 'Tue', value: 1.0 },
+    { label: 'Wed', value: 1.0 },
+    { label: 'Thu', value: 1.1 },
+    { label: 'Fri', value: 1.1 },
+    { label: 'Sat', value: 1.2 },
+    { label: 'Sun', value: 1.2 },
+  ],
+  '30d': [
+    { label: 'Week 1', value: 0.8 },
+    { label: 'Week 2', value: 0.9 },
+    { label: 'Week 3', value: 1.1 },
+    { label: 'Week 4', value: 1.2 },
+  ],
+  '12m': [
+    { label: 'Dec', value: 0.1 },
+    { label: 'Jan', value: 0.2 },
+    { label: 'Feb', value: 0.3 },
+    { label: 'Mar', value: 0.4 },
+    { label: 'Apr', value: 0.6 },
+    { label: 'May', value: 0.7 },
+    { label: 'Jun', value: 0.8 },
+    { label: 'Jul', value: 0.9 },
+    { label: 'Aug', value: 1.0 },
+    { label: 'Sep', value: 1.1 },
+    { label: 'Oct', value: 1.2 },
+    { label: 'Nov', value: 1.2 },
+  ],
+}
+
+export const rainSeries = {
+  '7d': [
+    { label: 'Mon', value: 10 },
+    { label: 'Tue', value: 25 },
+    { label: 'Wed', value: 30 },
+    { label: 'Thu', value: 20 },
+    { label: 'Fri', value: 40 },
+    { label: 'Sat', value: 35 },
+    { label: 'Sun', value: 30 },
+  ],
+  '30d': [
+    { label: 'Week 1', value: 15 },
+    { label: 'Week 2', value: 25 },
+    { label: 'Week 3', value: 35 },
+    { label: 'Week 4', value: 40 },
+  ],
+  '12m': [
+    { label: 'Dec', value: -10 },
+    { label: 'Jan', value: -5 },
+    { label: 'Feb', value: 0 },
+    { label: 'Mar', value: 5 },
+    { label: 'Apr', value: 10 },
+    { label: 'May', value: 15 },
+    { label: 'Jun', value: 20 },
+    { label: 'Jul', value: 25 },
+    { label: 'Aug', value: 30 },
+    { label: 'Sep', value: 30 },
+    { label: 'Oct', value: 35 },
+    { label: 'Nov', value: 40 },
+  ],
+}
+
+export const outlook = [
+  { day: 'Mon', type: 'rain', temp: '30°' },
+  { day: 'Tue', type: 'rain', temp: '29°' },
+  { day: 'Wed', type: 'cloud', temp: '30°' },
+  { day: 'Thu', type: 'sun', temp: '32°' },
+  { day: 'Fri', type: 'cloud', temp: '31°' },
+  { day: 'Sat', type: 'rain', temp: '29°' },
+  { day: 'Sun', type: 'rain', temp: '28°' },
+]
+
+export const alerts = [
+  {
+    id: 1,
+    regionId: 'portharcourt',
+    region: 'Port Harcourt',
+    level: 'warning',
+    type: 'flood',
+    title: 'Flood risk on low lying roads',
+    time: 'Issued 2 hours ago',
+    hoursAgo: 2,
+    expires: 'Tomorrow, 6:00 PM',
+    description:
+      'Heavy rain over the past two days has soaked the ground. Roads and underpasses in low areas can flood quickly.',
+    details:
+      'Rainfall in Port Harcourt is running far above normal, linked to warmer than usual ocean waters. Drains in low lying areas are struggling to keep up. More rain is expected until tomorrow afternoon, so water can build up within minutes on roads, junctions and open drains. Conditions should ease by tomorrow evening if the forecast holds.',
+    tips: [
+      'Avoid low lying roads and underpasses.',
+      'Never drive or walk through moving water.',
+      'Charge your phone and keep essentials ready.',
+    ],
+  },
+  {
+    id: 2,
+    regionId: 'portharcourt',
+    region: 'Port Harcourt',
+    level: 'watch',
+    type: 'storm',
+    title: 'Strong winds expected this evening',
+    time: 'Issued 5 hours ago',
+    hoursAgo: 5,
+    expires: 'Today, 11:00 PM',
+    description: 'Gusty winds are likely from late afternoon and may bring down branches and loose roofing.',
+    details:
+      'A band of storms is moving across the city this evening. Winds can reach 45 km/h in gusts. Loose objects, market stalls and weak branches are the main risks. Winds should calm after about 11:00 PM.',
+    tips: [
+      'Secure loose items outside your home.',
+      'Stay away from large trees and power lines.',
+      'Delay outdoor work until the winds calm down.',
+    ],
+  },
+  {
+    id: 3,
+    regionId: 'lagos',
+    region: 'Lagos',
+    level: 'watch',
+    type: 'flood',
+    title: 'Heavy rain likely over the next 48 hours',
+    time: 'Issued yesterday',
+    hoursAgo: 24,
+    expires: 'In 2 days, 12:00 PM',
+    description: 'Warmer sea waters are feeding repeated rain bands. Side streets and low areas may hold water.',
+    details:
+      'Sea surface temperatures near the coast are well above normal, which is adding moisture to the air. Expect steady rain with some heavy bursts through the next two days. Drainage in busy markets and older neighbourhoods is most likely to fill up, which can slow traffic across the city.',
+    tips: [
+      'Carry an umbrella or rain jacket.',
+      'Leave earlier than usual for trips.',
+      'Check the road before you set off.',
+    ],
+  },
+  {
+    id: 4,
+    regionId: 'lagos',
+    region: 'Lagos',
+    level: 'watch',
+    type: 'storm',
+    title: 'Rough waters for boats and canoes',
+    time: 'Issued 12 hours ago',
+    hoursAgo: 12,
+    expires: 'Tomorrow, 10:00 AM',
+    description: 'Higher waves and gusty winds are expected on the water. Small boats and canoes should stay in port.',
+    details:
+      'Wave heights of 2 to 3 metres are expected offshore, with strong gusts near the waterfront. Fishing boats and passenger boats face the greatest risk until tomorrow morning.',
+    tips: [
+      'Keep small boats and canoes in port.',
+      'Stay off beaches and jetties during rough waves.',
+      'Follow instructions from harbour authorities.',
+    ],
+  },
+  {
+    id: 5,
+    regionId: 'kano',
+    region: 'Kano',
+    level: 'watch',
+    type: 'heat',
+    title: 'Very hot afternoons ahead',
+    time: 'Issued 8 hours ago',
+    hoursAgo: 8,
+    expires: 'Tomorrow, 8:00 PM',
+    description: 'Daytime temperatures are well above normal, which raises the risk of heat stress.',
+    details:
+      'Temperatures are expected to reach 36 degrees or higher through the afternoon. Children, older adults and people who work outdoors are at higher risk of heat exhaustion, especially around midday.',
+    tips: [
+      'Drink water often, even if you do not feel thirsty.',
+      'Rest in the shade during the hottest hours.',
+      'Check on neighbours who are elderly or unwell.',
+    ],
+  },
+  {
+    id: 6,
+    regionId: 'maiduguri',
+    region: 'Maiduguri',
+    level: 'watch',
+    type: 'heat',
+    title: 'Hot and dusty afternoons',
+    time: 'Issued 10 hours ago',
+    hoursAgo: 10,
+    expires: 'Tomorrow, 7:00 PM',
+    description: 'Very high heat and dusty air may affect your breathing and make outdoor work harder.',
+    details:
+      'Temperatures are close to 38 degrees and dust is hanging in the air. People with asthma or chest problems may feel worse, and long hours outside can quickly lead to heat exhaustion.',
+    tips: [
+      'Limit outdoor work during the afternoon.',
+      'Cover your nose and mouth when it is dusty.',
+      'Drink water often and wear light clothes.',
+    ],
+  },
+]
+
+export const regionCoords = {
+  lagos: [6.5244, 3.3792],
+  abuja: [9.0765, 7.3986],
+  portharcourt: [4.8156, 7.0498],
+  kano: [12.0022, 8.592],
+  enugu: [6.4584, 7.5464],
+  maiduguri: [11.8311, 13.151],
+}
